@@ -1,0 +1,13 @@
+{
+  "name": "u1s11-street-fighter-crud",
+  "version": "1.0.0",
+  "description": "Ejercicio CRUD de usuarios con Express",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js"
+  },
+  "dependencies": {
+    "express": "^4.22.1"
+  }
+}
